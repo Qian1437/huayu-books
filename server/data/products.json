@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "title": "My First Chinese Words",
+    "author": "Tian Tian Zhongwen",
+    "category": "Early Learning",
+    "price": 19.99,
+    "cover": "book1.png"
+  },
+  {
+    "id": 2,
+    "title": "The Monkey King",
+    "author": "Folk Stories Press",
+    "category": "Storybooks & Folk Tales",
+    "price": 14.5,
+    "cover": "book2.png"
+  },
+  {
+    "id": 3,
+    "title": "Chinese Made Easy",
+    "author": "Yamin Ma",
+    "category": "Chinese Language Textbooks",
+    "price": 32.0,
+    "cover": "book3.png"
+  },
+  {
+    "id": 4,
+    "title": "Fun Pinyin Practice Workbook",
+    "author": "Zhao Li",
+    "category": "Workbooks & Exercises",
+    "price": 9.99,
+    "cover": "book4.png"
+  },
+  {
+    "id": 5,
+    "title": "Chinese Festivals Explained",
+    "author": "Chen Mei",
+    "category": "Chinese History & Culture",
+    "price": 21.0,
+    "cover": "book5.png"
+  },
+  {
+    "id": 6,
+    "title": "Learning Chinese with Comics",
+    "author": "Comic Book Studio",
+    "category": "Comics & Graphic Novels",
+    "price": 17.5,
+    "cover": "book6.png"
+  },
+    {
+        "id": 7,
+        "title": "Chinese Calligraphy for Beginners",
+        "author": "Wang Shu",
+        "category": "Arts & Crafts",
+        "price": 15.0,
+        "cover": "book7.png"
+    },
+    {
+        "id": 8,
+        "title": "Mandarin Vocabulary Builder",
+        "author": "Li Hua",
+        "category": "Language Learning Tools",
+        "price": 12.99,
+        "cover": "book8.png"
+    },
+    {
+        "id": 9,
+        "title": "The Art of Chinese Cooking",
+        "author": "Chef Wang",
+        "category": "Cookbooks & Food",
+        "price": 25.0,
+        "cover": "book9.png"
+    },
+    {
+        "id": 10,
+        "title": "Chinese Myths and Legends",
+        "author": "Zhang Wei",
+        "category": "Mythology & Folklore",
+        "price": 18.0,
+        "cover": "book10.png"
+    }
+]
